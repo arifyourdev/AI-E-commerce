@@ -55,8 +55,8 @@ You only need to do this once.
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-eccomerce.git
-cd ai-eccomerce
+git clone https://github.com/arifyourdev/AI-E-commerce.git
+cd AI-E-commerce
 npm ci
 ```
 
@@ -179,3 +179,7 @@ To set an environment variable for one terminal, use `export NAME=value` on macO
 - [System architecture](docs/02-system-architecture.md)
 - [Database schema](docs/03-database-schema.md)
 - Module guides: [foundation](docs/04-module-0-foundation.md), [sign-in](docs/05-module-1-auth.md), [catalog](docs/06-module-2-catalog.md), [inventory](docs/07-module-3-inventory.md), [cart](docs/08-module-4-cart.md), [orders](docs/09-module-5-orders.md), [admin API](docs/10-module-7-admin.md), [storefront](docs/11-module-8-storefront.md), [admin dashboard](docs/12-module-7b-admin-ui.md), [AI assistant](docs/13-module-9-chat.md)
+
+## License
+
+Released under the [MIT License](LICENSE).

@@ -1,0 +1,35 @@
+node_modules/
+dist/
+coverage/
+*.log
+
+# Prisma generated client (rebuilt by `prisma generate`)
+apps/api/src/generated/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+# Public, non-secret Vite settings for the admin app in development.
+!apps/admin/.env.development
+*.pem
+
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Next.js
+.next/
+apps/web/next-env.d.ts
+
+# Python (apps/chat)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Product images uploaded through the admin (local data; the API creates the folder)
+/uploads/

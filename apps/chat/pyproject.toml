@@ -1,0 +1,28 @@
+[project]
+name = "shop-chat"
+version = "0.1.0"
+description = "AI shopping assistant for the store (Module 9): FastAPI + OpenAI, tools call the Node API."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.168,<1",
+  "uvicorn[standard]>=0.30",
+  "openai>=3.74,<4",
+  # Pinned: Windows Smart App Control blocks the jiter 0.21.0 / 0.20.1 DLLs on
+  # the development machine ("An Application Control policy has blocked this
+  # file"); 0.19.0 loads and satisfies openai's jiter>=0.16 requirement.
+  "jiter==0.19.0",
+  "httpx>=0.28",
+  "redis>=5",
+  "pyjwt[crypto]>=2.9",
+  "pydantic>=2.9",
+  "pydantic-settings>=2.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "fakeredis>=2.26"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
